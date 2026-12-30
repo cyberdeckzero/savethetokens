@@ -15,7 +15,7 @@ function printHelp() {
   console.log("  savethetokens uninstall   Remove skill from ~/.claude/skills/savethetokens/");
   console.log("  savethetokens --version   Print version");
   console.log("  savethetokens --help      Show this help\n");
-  console.log("Learn more: https://github.com/Redclawww/save-the-tokens");
+  console.log("Learn more: https://github.com/cyberdeckzero/savethetokens");
 }
 
 if (!command || command === "--help" || command === "-h" || command === "help") {

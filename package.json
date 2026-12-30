@@ -20,9 +20,9 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Redclawww/savethetokens.git"
+    "url": "git+https://github.com/cyberdeckzero/savethetokens.git"
   },
-  "homepage": "https://github.com/Redclawww/savethetokens#readme",
+  "homepage": "https://github.com/cyberdeckzero/savethetokens#readme",
   "engines": {
     "node": ">=14"
   }
